@@ -1,8 +1,3 @@
-Perfect 👍 Here’s the **full `README.md` file content** you can directly save into your repo:
-
----
-
-````markdown
 # 🎥 YouTube RAG Chatbot
 
 A **Retrieval-Augmented Generation (RAG) Chatbot** that allows users to input any **YouTube video ID** and ask questions about its content.  
@@ -36,7 +31,6 @@ The chatbot extracts the video transcript, processes it into embeddings, and use
    ```bash
    git clone https://github.com/Rishu5kumar/YouTube_RAG_Chatbot.git
    cd YouTube_RAG_Chatbot
-````
 
 2. **Create a virtual environment**
 
